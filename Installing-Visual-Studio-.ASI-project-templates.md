@@ -1,6 +1,8 @@
 #### How to use it
-**1.** Create 'Plugin-SDK' folder in `\Documents\Visual Studio 2015\Templates\ProjectTemplates\`
+**1.** Put `Plugin-SDK`* folder to `\Documents\Visual Studio 2015\Templates\ProjectTemplates\`
 ![Img1](http://i.imgur.com/U4axpG6.png)
+
+_* `Plugin-SDK` folder can be found at `plugin-sdk/extra/VS templates/`_
 
 ***
 
