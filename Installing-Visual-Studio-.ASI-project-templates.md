@@ -7,14 +7,14 @@ _* `Plugin-SDK` folder can be found at `plugin-sdk/extra/VS templates/`_
 ***
 
 ##### GTA San Andreas
-**2.1** Download `GTASA.zip` and open it.
+**2.1** Open `GTASA.zip`.
 
 **2.2** Extract ProjectSA.vcxproj somewhere, open it with Notepad.
 
 **2.3** With "Replace" command, replace all occurrences of `D:\Games\Grand Theft Auto - San Andreas\scripts\` with a path to your .asi plugins folder
 
 ##### GTA Vice City
-**2.1** Download `GTAVC.zip` and open it.
+**2.1** Open `GTAVC.zip`.
 
 **2.2** Extract ProjectVC.vcxproj somewhere, open it with Notepad.
 
