@@ -1,7 +1,7 @@
 # Welcome to the plugin-sdk wiki!
 [**Installing Visual Studio .ASI project templates**](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-Visual-Studio-.ASI-project-templates)
 
-[**Plugin-SDK projects build configurations**](https://github.com/DK22Pac/plugin-sdk/wiki/Plugin-SDK-projects-build-configurations)
+[**Plugin SDK projects build configurations**](https://github.com/DK22Pac/plugin-sdk/wiki/Plugin-SDK-projects-build-configurations)
 
 # Добро пожаловать на вики plugin-sdk!
 [**Установка Visual Studio Community**](https://github.com/DK22Pac/plugin-sdk/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-Visual-Studio-Community)
