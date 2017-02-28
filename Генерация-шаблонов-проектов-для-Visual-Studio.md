@@ -1,4 +1,5 @@
 1) Открыть приложение `plugin-sdk-project-wizard.exe` в папке `Tools\plugin-sdk-project-wizard`
+
 2) Настроить параметры
 
 ![Img1](http://imgh.us/img1_7.png)
