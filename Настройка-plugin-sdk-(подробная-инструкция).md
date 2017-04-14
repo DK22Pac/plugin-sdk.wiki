@@ -55,7 +55,7 @@
 
 Теперь мы можем создавать проекты ASI/CLEO плагинов в Visual Studio.
 
-![Img2](http://imgh.us/Img22_1.png)
+![Img2](http://i.imgur.com/eaPCFV4.png)
 
 Более подробно о создании новых плагинов: <...>
 
