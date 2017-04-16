@@ -5,7 +5,7 @@ You can use special programs to update/modify the repository:
 
 [TortoiseGit](https://tortoisegit.org)
 
-Download `Git`, install, download` TortoiseGit`, install. After that, new items will appear in the Windows context menu.
+Download `Git`, install, download `TortoiseGit`, install. After that, new items will appear in the Windows context menu.
 
 ## 2. Copying plugin-sdk repository to your disk
 
