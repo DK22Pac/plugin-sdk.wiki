@@ -1,4 +1,6 @@
 # Welcome to the plugin-sdk wiki!
+[**Installing Visual Studio**](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-Visual-Studio)
+
 [**Plugin SDK projects build configurations**](https://github.com/DK22Pac/plugin-sdk/wiki/Plugin-SDK-projects-build-configurations)
 
 # Добро пожаловать на вики plugin-sdk!
