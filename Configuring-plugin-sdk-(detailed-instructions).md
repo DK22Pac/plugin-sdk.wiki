@@ -29,7 +29,7 @@ Now you will have the repository folder of plugin-sdk.
 
 ## 3. Building plugin-sdk
 
-Go to the created folder (`plugin-sdk`), open plugin.sln. After this, plugin-sdk solution will be opened in Visual Studio. Choose `Release` building mode: :
+Go to the created folder (`plugin-sdk`), open plugin.sln. After this, plugin-sdk solution will be opened in Visual Studio. Choose `Release` building mode:
 
 ![Img5](http://i.imgur.com/EHUiQoQ.png)
 
@@ -39,7 +39,7 @@ Now switch to `Debug` building mode, and build projects again - press `F7`.
 
 ## 4. Installing project templates
 
-1) Open `plugin-sdk-project-wizard.exe` in `plugin-sdk\tools\plugin-sdk-project-wizard`
+1) Open `plugin-sdk-project-wizard.exe` in `plugin-sdk\tools\plugin-sdk-project-wizard` folder
 
 2) Setup parameters
 
@@ -57,6 +57,6 @@ Now you can create ASI/CLEO plugins in Visual Studio.
 
 ![Img2](http://i.imgur.com/eaPCFV4.png)
 
-More detailed about plugins creation: <...>
+More details about plugins creation: <...>
 
-More detailed about updating plugin-sdk repository and making your changes: [Updating plugin sdk and making your changes](https://github.com/DK22Pac/plugin-sdk/wiki/Updating-plugin-sdk-and-making-your-changes)
+More details about updating plugin-sdk repository and making your changes: [Updating plugin sdk and making your changes](https://github.com/DK22Pac/plugin-sdk/wiki/Updating-plugin-sdk-and-making-your-changes)
