@@ -5,7 +5,7 @@ This article is written to clarify some aspects of installing Visual Studio, whi
 
 Visual Studio 2017 is distributed in three main versions - Community, Professional and Enterprise.
 
-You can download Visual Studio 2017 at the page https://www.visualstudio.com/ru/downloads/
+You can download Visual Studio 2017 at the page https://www.visualstudio.com/downloads/
 
 The Community version is available for free, Professional and Enterprise versions are available for trial period.
 
