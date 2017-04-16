@@ -17,11 +17,9 @@ For more detailed settings, go to the "Individual components" tab. Here you can 
 
 ![Img2](http://i.imgur.com/I6s1Y1C.png)
 
-Во вкладке "Языковые пакеты" выбираем нужные языки.
+In the "Language Packages" tab, select the languages ​​you want.
 
 ![Img3](http://i.imgur.com/c75PCTJ.png)
-
-In the "Language Packages" tab, select the languages ​​you want.
 
 When you start Visual Studio for the first time, you need to select a color theme, as well as the parameters of the development environment ("Visual C ++").
 
