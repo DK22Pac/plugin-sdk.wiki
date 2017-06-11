@@ -24,4 +24,4 @@ In the "Language Packages" tab, select the languages ​​you want.
 When you start Visual Studio for the first time, you need to select a color theme, as well as the parameters of the development environment ("Visual C ++").
 
 
-After installing Visual Studio, you can proceed to install the plugin-sdk components (see [Настройка plugin sdk (подробная инструкция)](https://github.com/DK22Pac/plugin-sdk/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-plugin-sdk-(%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F)).
+After installing Visual Studio, you can proceed to install the plugin-sdk components (see [Configuring plugin-sdk (detailed instructions)](https://github.com/DK22Pac/plugin-sdk/wiki/Configuring-plugin-sdk-(detailed-instructions))).
