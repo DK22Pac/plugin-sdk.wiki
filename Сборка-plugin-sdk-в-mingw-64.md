@@ -19,7 +19,7 @@ https://sourceforge.net/projects/mingw-w64/
 
 ![](http://i.imgur.com/p3Obz7U.png)
 
-5. Запустить файл `mingw-build.bat` в папке plugni-sdk и дождаться окончания сборки:
+5. Запустить файл `mingw-build.bat` в папке plugin-sdk и дождаться окончания сборки:
 
 ![](http://i.imgur.com/LbJNeb4.png)
 
