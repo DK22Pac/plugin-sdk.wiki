@@ -1,25 +1,6 @@
-1. Скачать plugin-sdk в .zip-формате (с последующей распаковкой), или клонировать репозиторий, используя инструменты git. Конечная папка должна называться "plugin-sdk":
+1. [Установить mingw-64](https://github.com/DK22Pac/plugin-sdk/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-mingw-64)
 
-![](http://i.imgur.com/30IRM9V.png)
-
-2. Скачать mingw-64
-https://sourceforge.net/projects/mingw-w64/
-
-3. Запустить скачанный инсталлятор. Выбрать следующие параметры:
-
-![](http://i.imgur.com/QCydHUq.png)
-
-Также указать папку установки:
-
-![](http://i.imgur.com/9FprIKK.png)
-
-4. Добавить папку с инструментами mingw-64 (`папка установки mingw-64/mingw32/bin`) в переменную Path:
-
-Мой компьютер > Свойства > Дополнительные параметры системы > Дополнительно > Переменные среды > Системные переменные
-
-![](http://i.imgur.com/p3Obz7U.png)
-
-5. Запустить файл `mingw-build.bat` в папке plugin-sdk и дождаться окончания сборки:
+2. Запустить файл `mingw-build.bat` в папке plugin-sdk и дождаться окончания сборки:
 
 ![](http://i.imgur.com/LbJNeb4.png)
 
