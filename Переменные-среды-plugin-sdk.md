@@ -8,6 +8,12 @@ RWD3D9_DIR | папка rwd3d9 (папка, в которой находятся
 | CLEO_SDK_SA_DIR | папка CLEO SDK для GTA SA (папка, в которой находятся cleo.h и cleo.lib) | D:\Projects\CLEO\sa\cleo_sdk |
 | CLEO_SDK_VC_DIR | папка CLEO SDK для GTA VC (папка, в которой находятся cleo.h и cleo.lib) | D:\Projects\CLEO\vc\cleo_sdk |
 | CLEO_SDK_III_DIR | папка CLEO SDK для GTA 3 (папка, в которой находятся cleo.h и cleo.lib) | D:\Projects\CLEO\iii\cleo_sdk |
+| GTA_SA_ASI_DIR | папка для сохранения ASI-плагинов (GTA San Andreas) | D:\GTASA\scripts |
+| GTA_VC_ASI_DIR | папка для сохранения ASI-плагинов (GTA Vice City) | D:\GTAVC\scripts |
+| GTA_III_ASI_DIR | папка для сохранения ASI-плагинов (GTA 3) | D:\GTA3\scripts |
+| GTA_SA_CLEO_DIR | папка для сохранения CLEO-плагинов (GTA San Andreas) | D:\GTASA\cleo |
+| GTA_VC_CLEO_DIR | папка для сохранения CLEO-плагинов (GTA Vice City) | D:\GTAVC\cleo |
+| GTA_III_CLEO_DIR | папка для сохранения CLEO-плагинов (GTA 3) | D:\GTA3\cleo |
 
 Для добавления переменной, необходимо:
 1. Зайти в `Панель управления` > `Система и безопасность` > `Система`
