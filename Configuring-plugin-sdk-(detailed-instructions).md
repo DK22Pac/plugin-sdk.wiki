@@ -57,6 +57,14 @@ Now you can create ASI/CLEO plugins in Visual Studio.
 
 ![Img2](http://i.imgur.com/eaPCFV4.png)
 
+## 5. Setting required Environment Variables
+
+To successfully build plugin-sdk you must set global variables pointing to required compilation components.
+
+[Description of common variables](https://github.com/DK22Pac/plugin-sdk/wiki/Environment-Variables-for-plugin-sdk)
+
+-------------------------------
+
 More details about plugins creation: <...>
 
 More details about updating plugin-sdk repository and making your changes: [Updating plugin sdk and making your changes](https://github.com/DK22Pac/plugin-sdk/wiki/Updating-plugin-sdk-and-making-your-changes)
