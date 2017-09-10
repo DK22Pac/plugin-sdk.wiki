@@ -11,9 +11,9 @@ RWD3D9_DIR | Folder of rwd3d9 (libs and source folders for the DirectX 9 addon f
 | GTA_SA_ASI_DIR | Output folder for ASI-mods (GTA San Andreas) | D:\GTASA\scripts |
 | GTA_VC_ASI_DIR | Output folder for ASI-mods (GTA Vice City) | D:\GTAVC\scripts |
 | GTA_III_ASI_DIR | Output folder for ASI-mods (GTA 3) | D:\GTA3\scripts |
-| GTA_SA_CLEO_DIR | Output folder for ASI-mods (GTA San Andreas) | D:\GTASA\cleo |
-| GTA_VC_CLEO_DIR | Output folder for ASI-mods (GTA Vice City) | D:\GTAVC\cleo |
-| GTA_III_CLEO_DIR | Output folder for ASI-mods (GTA 3) | D:\GTA3\cleo |
+| GTA_SA_CLEO_DIR | CLEO game script folder (GTA San Andreas) | D:\GTASA\cleo |
+| GTA_VC_CLEO_DIR | CLEO game script folder (GTA Vice City) | D:\GTAVC\cleo |
+| GTA_III_CLEO_DIR | CLEO game script folder (GTA 3) | D:\GTA3\cleo |
 
 To build the plugin-sdk and projects that use the plugin-sdk, you need to create a special environment variable called `PLUGIN_SDK_DIR`. For any projects that use the DirectX 9 SDK you need to set the `DIRECTX9_SDK_DIR` environment variable (and for GTA Vice City and GTA 3 - there is the variable `RWD3D9_DIR`). Any projects that use CLEO require the presence of the `CLEO_SDK_SA_DIR` (for GTA San Andreas), `CLEO_SDK_VC_DIR` (for GTA Vice City), `CLEO_SDK_III_DIR` (for GTA 3) environment variable. 
 Any other variable is not mandatory.
