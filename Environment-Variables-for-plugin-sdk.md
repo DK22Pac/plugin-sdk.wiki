@@ -25,3 +25,9 @@ To add an Environment Variable to your system, follow these steps:
 4. Put in the variable value (actually the approprivate path) and click `OK`
 
 Be careful that you DO NOT put trailing slashes (e.g. C:\WINDOWS\\) into the variables.
+
+## Automatic configuration
+
+There is a tool called `psdk_config.exe` in the repository that attempts to automatically find plugin-sdk folders and set their Environment Variables. You can find it under `tools\\plugin-sdk-config\\psdk_config.exe`.
+
+The tool looks into common directories such as the Desktop, the Program Files folder as well as the default locations.
