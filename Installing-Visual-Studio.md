@@ -1,5 +1,6 @@
-Writing plugins with plugin-sdk requires Microsoft Visual Studio 2017.
-> ! Earlier versions of Visual Studio (before 2015) do not support the latest C++ standard, so the use of plugin-sdk in these versions is not possible.
+Writing plugins with plugin-sdk requires Microsoft Visual Studio 2010 or higher.
+It's recommended to use the latest Visual Studio version, 2017.
+> ! Earlier versions of Visual Studio (before 2015) do not support the latest C++ standard, so you should also install a compiler (mingw-64) to be able to compile in these versions.
 
 This article is written to clarify some aspects of installing Visual Studio, which may seem like a complex process for people who have not worked with it before.
 
