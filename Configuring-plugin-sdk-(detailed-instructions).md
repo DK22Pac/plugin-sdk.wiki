@@ -40,7 +40,7 @@ See detailed guide <...here>
 
 ## 5. Building plugin-sdk
 
-Go to the created folder (`plugin-sdk`), open plugin.sln. After this, plugin-sdk solution will be opened in Visual Studio. Choose `Release` building mode:
+Go to the created folder (`plugin-sdk`), and run premake_vsX.bat file (where 'X' is your Visual Studio version). When it says "Done", close the window and open newly-generated plugin.sln file. After this, plugin-sdk solution will be opened in Visual Studio. Choose `Release` building mode:
 
 ![Img5](http://i.imgur.com/EHUiQoQ.png)
 
