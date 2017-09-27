@@ -33,7 +33,12 @@ To successfully build plugin-sdk you must set global variables pointing to requi
 
 [Description of common variables](https://github.com/DK22Pac/plugin-sdk/wiki/Environment-Variables-for-plugin-sdk)
 
-## 4. Building plugin-sdk
+## 4. Installing mingw-64 (Visual Studio 2010-2013 only)
+
+If you use Visual Studio 2010-2013, you must install mingw-64.
+See detailed guide <...here>
+
+## 5. Building plugin-sdk
 
 Go to the created folder (`plugin-sdk`), open plugin.sln. After this, plugin-sdk solution will be opened in Visual Studio. Choose `Release` building mode:
 
@@ -43,7 +48,7 @@ Now build projects: press `F7`. This operation will take some time.
 
 Now switch to `Debug` building mode, and build projects again - press `F7`.
 
-## 5. Installing project templates
+## 6. Installing project templates
 
 1) Open `plugin-sdk-project-wizard.exe` in `plugin-sdk\tools\plugin-sdk-project-wizard` folder
 
