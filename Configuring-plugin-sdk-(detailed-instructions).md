@@ -27,7 +27,13 @@ Now you will have the repository folder of plugin-sdk.
 
 ![Img4](http://i.imgur.com/pNlgHaz.png)
 
-## 3. Building plugin-sdk
+## 3. Setting required Environment Variables
+
+To successfully build plugin-sdk you must set global variables pointing to required compilation components.
+
+[Description of common variables](https://github.com/DK22Pac/plugin-sdk/wiki/Environment-Variables-for-plugin-sdk)
+
+## 4. Building plugin-sdk
 
 Go to the created folder (`plugin-sdk`), open plugin.sln. After this, plugin-sdk solution will be opened in Visual Studio. Choose `Release` building mode:
 
@@ -37,7 +43,7 @@ Now build projects: press `F7`. This operation will take some time.
 
 Now switch to `Debug` building mode, and build projects again - press `F7`.
 
-## 4. Installing project templates
+## 5. Installing project templates
 
 1) Open `plugin-sdk-project-wizard.exe` in `plugin-sdk\tools\plugin-sdk-project-wizard` folder
 
@@ -56,12 +62,6 @@ New templates will be created in "ASI" (.asi plugins) and "CLEO" (.cleo plugins)
 Now you can create ASI/CLEO plugins in Visual Studio.
 
 ![Img2](http://i.imgur.com/eaPCFV4.png)
-
-## 5. Setting required Environment Variables
-
-To successfully build plugin-sdk you must set global variables pointing to required compilation components.
-
-[Description of common variables](https://github.com/DK22Pac/plugin-sdk/wiki/Environment-Variables-for-plugin-sdk)
 
 -------------------------------
 
