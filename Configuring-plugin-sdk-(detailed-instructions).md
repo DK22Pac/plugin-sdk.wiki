@@ -33,14 +33,18 @@ To successfully build plugin-sdk you must set global variables pointing to requi
 
 [Description of common variables](https://github.com/DK22Pac/plugin-sdk/wiki/Environment-Variables-for-plugin-sdk)
 
-## 4. Installing mingw-64 (Visual Studio 2010-2013 only)
+## 4. Installing mingw-64 (Only for Visual Studio 2010-2013, Code::Blocks and CodeLite)
 
-If you use Visual Studio 2010-2013, you must install mingw-64.
-See detailed guide <...here>
+If you use Visual Studio 2010-2013, Code::Blocks or CodeLite, you must install mingw-64.
+See detailed guide [Installing mingw-64](https://github.com/DK22Pac/plugin-sdk/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-mingw-64)
 
 ## 5. Building plugin-sdk
 
-Go to the created folder (`plugin-sdk`), and run `premake_vsX.bat` file (where 'X' is your Visual Studio version). When it says "Done", close the window and open newly-generated plugin.sln file. After this, plugin-sdk solution will be opened in Visual Studio. Choose `Release` building mode:
+Go to the `plugin-sdk\tools\generate`, and run .bat file for your IDE. When it says "Done", close the window and open newly-generated solution (Visual Studio) or workspace (Code::Blocks, CodeLite) file in your IDE. Now build solution/workspace in Release in Debug modes.
+
+### Visual Studio
+
+Choose `Release` building mode:
 
 ![Img5](http://i.imgur.com/EHUiQoQ.png)
 
@@ -49,6 +53,8 @@ Now build projects: press `F7`. This operation will take some time.
 Now switch to `Debug` building mode, and build projects again - press `F7`.
 
 ## 6. Installing project templates
+
+### Visual Studio
 
 1) Open `plugin-sdk-project-wizard.exe` in `plugin-sdk\tools\plugin-sdk-project-wizard` folder
 
@@ -69,7 +75,5 @@ Now you can create ASI/CLEO plugins in Visual Studio.
 ![Img2](http://i.imgur.com/eaPCFV4.png)
 
 -------------------------------
-
-More details about plugins creation: <...>
 
 More details about updating plugin-sdk repository and making your changes: [Updating plugin sdk and making your changes](https://github.com/DK22Pac/plugin-sdk/wiki/Updating-plugin-sdk-and-making-your-changes)
