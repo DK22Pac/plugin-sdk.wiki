@@ -6,5 +6,5 @@
 | Visual Studio 2013 |  Yes                   | Yes               | Yes                    | No             |
 | Visual Studio 2012 |  Yes                   | Yes               | Yes                    | No             |
 | Visual Studio 2010 |  Yes                   | Yes               | Yes                    | No             |
-| Code::Blocks       |  Yes                   | Yes               | No                     | No             |
+| Code::Blocks       |  Yes                   | Yes               | Yes                    | Yes            |
 | CodeLite           |  No                    | No                | No                     | No             |
