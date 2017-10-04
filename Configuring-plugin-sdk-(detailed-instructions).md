@@ -33,14 +33,14 @@ To successfully build plugin-sdk you must set global variables pointing to requi
 
 [Description of common variables](https://github.com/DK22Pac/plugin-sdk/wiki/Environment-Variables-for-plugin-sdk)
 
-## 4. Installing mingw-64 (Only for Visual Studio 2010-2013, Code::Blocks and CodeLite)
+## 4. Installing mingw-64 (Only for Visual Studio 2010-2013 and Code::Blocks)
 
-If you use Visual Studio 2010-2013, Code::Blocks or CodeLite, you must install mingw-64.
+If you use Visual Studio 2010-2013 or Code::Blocks, you must install mingw-64.
 See detailed guide [Installing mingw-64](https://github.com/DK22Pac/plugin-sdk/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-mingw-64)
 
 ## 5. Building plugin-sdk
 
-Go to the `plugin-sdk\tools\generate`, and run .bat file for your IDE. When it says "Done", close the window and open newly-generated solution (Visual Studio) or workspace (Code::Blocks, CodeLite) file in your IDE. Now build solution/workspace in Release in Debug modes.
+Go to the `plugin-sdk\tools\generate`, and run .bat file for your IDE. When it says "Done", close the window and open newly-generated solution (Visual Studio) or workspace (Code::Blocks) file in your IDE. Now build solution/workspace in Release in Debug modes.
 
 ### Visual Studio
 
