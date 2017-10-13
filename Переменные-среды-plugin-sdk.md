@@ -11,7 +11,7 @@ RWD3D9_DIR | папка rwd3d9 (папка, в которой находятся
 | CLEO_SDK_SA_DIR | папка CLEO SDK для GTA SA (папка, в которой находятся cleo.h и cleo.lib) | D:\Projects\CLEO\sa\cleo_sdk |
 | CLEO_SDK_VC_DIR | папка CLEO SDK для GTA VC (папка, в которой находятся cleo.h и cleo.lib) | D:\Projects\CLEO\vc\cleo_sdk |
 | CLEO_SDK_III_DIR | папка CLEO SDK для GTA 3 (папка, в которой находятся cleo.h и cleo.lib) | D:\Projects\CLEO\iii\cleo_sdk |
-| MOONLOADER_SDK_SA_DIR | папка MoonLoader module SDK (папка, в которой находится папка "src") | D:\Projects\moonloader_module_sdk |
+| MOONLOADER_SDK_SA_DIR | папка MoonLoader module SDK (папка, в которой находится папка "src") | D:\Projects\ moonloader_module_sdk |
 
 Для сборки plugin-sdk и проектов, использующих plugin-sdk, обязательным является наличие переменной `PLUGIN_SDK_DIR`. Для сборки проектов, использующих возможности DirectX, обязательным является наличие переменной `DIRECTX9_SDK_DIR` (а для GTA Vice City и GTA 3 - также переменной `RWD3D9_DIR`). Для сборки проектов, использующих возможности CLEO, обязательным является наличие переменных `CLEO_SDK_SA_DIR` (для GTA San Andreas), `CLEO_SDK_VC_DIR` (для GTA Vice City), `CLEO_SDK_III_DIR` (для GTA 3). 
 Наличие других переменных не является обязательным.
