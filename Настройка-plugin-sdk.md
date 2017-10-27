@@ -26,7 +26,7 @@
 
 После установки нажмите кнопку `Generate` в разделе `Generate Plugin-SDK solution/workspace`. После этого будет создано решение plugin-sdk.
 
-## 3. Построение plugin-sdk
+## 3. Постройте решение plugin-sdk
 
 Зайдите в папку `plugin-sdk` и откройте созданное решение (plugin.sln для Visual Studio, plugin.workspace для Code::Blocks). Постройте решение в режимах Release и Debug.
 
@@ -39,4 +39,5 @@
 И строим из меню: `Build` > `Build solution` (по умолчанию - клавиша `F7`).
 
 ## См. также
+
 [Установка среды разработки](https://github.com/DK22Pac/plugin-sdk/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%81%D1%80%D0%B5%D0%B4%D1%8B-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D0%BA%D0%B8)
