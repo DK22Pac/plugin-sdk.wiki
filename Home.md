@@ -1,9 +1,8 @@
 # Welcome to the plugin-sdk wiki!
-[**Installing Visual Studio**](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-Visual-Studio)
 
-[**Configuring plugin sdk (detailed instructions)**](https://github.com/DK22Pac/plugin-sdk/wiki/Configuring-plugin-sdk-(detailed-instructions))
+[**Installing development environment (IDE)**](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-development-environment-(IDE))
 
-[**Updating plugin sdk and making your changes**](https://github.com/DK22Pac/plugin-sdk/wiki/Updating-plugin-sdk-and-making-your-changes)
+[**Set up plugin-sdk**](https://github.com/DK22Pac/plugin-sdk/wiki/Set-up-plugin-sdk)
 
 [**Plugin SDK projects build configurations**](https://github.com/DK22Pac/plugin-sdk/wiki/Plugin-SDK-projects-build-configurations)
 
