@@ -40,3 +40,5 @@ In the "Language Packages" tab, select the languages ​​you want.
 When you start Visual Studio for the first time, you need to select a color theme, as well as the parameters of the development environment ("Visual C ++").
 
 ## See also
+
+[Set up plugin-sdk](https://github.com/DK22Pac/plugin-sdk/wiki/Set-up-plugin-sdk)
