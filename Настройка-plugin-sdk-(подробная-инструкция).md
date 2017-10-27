@@ -16,12 +16,22 @@
 
 Запустите `installer-launcher.exe` в папке `plugin-sdk`.
 
+![Img1](https://i.imgur.com/NcfhBOx.png)
+
+Настройте переменные среды plugin-sdk в разделе `Setup Plugin-SDK environment variables`. Обязательной является переменная `PLUGIN_SDK_DIR`. Более подробно о переменных можно узнать [здесь](https://github.com/DK22Pac/plugin-sdk/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D1%81%D1%80%D0%B5%D0%B4%D1%8B-plugin-sdk).
+
+После установки переменной `PLUGIN_SDK_DIR` станет доступной установка дополнительных утилит для Visual Studio и Code::Blocks (нажмите кнопку в разделе `Install Plugin-SDK Wizard/Templates`).
+
+После установки нажмите кнопку `Generate` в разделе `Generate Plugin-SDK solution/workspace`. После этого будет создано решение plugin-sdk.
+
 ## 3. Построение plugin-sdk
 
-Заходим в папку `plugin-sdk`, открываем файл plugin.sln. В Visual Studio откроется решение plugin-sdk. Выбираем режим сборки: `Release`:
+Зайдите в папку `plugin-sdk` и откройте созданное решение (plugin.sln для Visual Studio, plugin.workspace для Code::Blocks). Постройте решение в режимах Release и Debug.
+
+### Visual Studio
+
+Выбираем режим построения (Release/Debug)
 
 ![Img5](http://i.imgur.com/EHUiQoQ.png)
 
-Строим проекты: нажимаем `F7`. Эта операция займёт кое-какое время.
-
-Переключаемся в режим сборки `Debug`, и ещё раз строим проекты - нажимаем `F7`.
+И строим из меню: `Build` > `Build solution` (по умолчанию - клавиша `F7`).
