@@ -5,6 +5,8 @@ https://sourceforge.net/projects/mingw-w64/
 
 ![](http://i.imgur.com/QCydHUq.png)
 
+> ! Версию (Version) можно сменить на актуальную (она будет выбрана по умолчанию).
+
 Также указать папку установки:
 
 ![](http://i.imgur.com/9FprIKK.png)
