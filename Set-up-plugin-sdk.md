@@ -36,7 +36,7 @@ Choose building mode
 
 ![Img5](http://i.imgur.com/EHUiQoQ.png)
 
-And use menu for building: `Build` > `Build solution` (`F7` key by default).
+And use menu for building: `Build` > `Build solution` (`Ctrl+Shift+B` by default).
 
 ## See also
 
