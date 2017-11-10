@@ -18,7 +18,7 @@ Launch `installer-launcher.exe` in `plugin-sdk` folder.
 
 ![Img1](https://i.imgur.com/NcfhBOx.png)
 
-> ! If you have problems running applications that use .NET Framework 4.0, you can try running the version of the installer that uses .NET Framework 3.5. To do this, open `tools\installer` and run `PluginSdkWizardInstaller_fw3.5.exe` _**with admin rights**_.
+> ! If you have problems running applications that use .NET Framework 4.0, you can try running the version of the installer that uses .NET Framework 3.5. To do this, open `tools\installer` and run `PluginSdkWizardInstaller_fw3.5.exe`.
 
 Setup plugin-sdk environment variables in the `Setup Plugin-SDK environment variables` section. The variable `PLUGIN_SDK_DIR` is mandatory. More information about variables can be found [here](https://github.com/DK22Pac/plugin-sdk/wiki/Environment-Variables-for-plugin-sdk).
 
