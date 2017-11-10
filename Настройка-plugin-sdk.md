@@ -18,7 +18,7 @@
 
 ![Img1](https://i.imgur.com/NcfhBOx.png)
 
-> ! Если у вас есть проблемы с запуском приложений, использующих .NET Framework 4.0, вы можете попробовать запустить версию установщика, который использует .NET Framework 3.5. Для этого откройте папку `tools\installer` и запустите `PluginSdkWizardInstaller_fw3.5.exe` _**с правами администратора**_
+> ! Если у вас есть проблемы с запуском приложений, использующих .NET Framework 4.0, вы можете попробовать запустить версию установщика, который использует .NET Framework 3.5. Для этого откройте папку `tools\installer` и запустите `PluginSdkWizardInstaller_fw3.5.exe`.
 
 Настройте переменные среды plugin-sdk в разделе `Setup Plugin-SDK environment variables`. Обязательной является переменная `PLUGIN_SDK_DIR`. Более подробно о переменных можно узнать [здесь](https://github.com/DK22Pac/plugin-sdk/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D1%81%D1%80%D0%B5%D0%B4%D1%8B-plugin-sdk).
 
