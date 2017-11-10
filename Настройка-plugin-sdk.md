@@ -36,7 +36,7 @@
 
 ![Img5](http://i.imgur.com/EHUiQoQ.png)
 
-И строим из меню: `Build` > `Build solution` (по умолчанию - клавиша `F7`).
+И строим из меню: `Build` > `Build solution` (по умолчанию - `Ctrl+Shift+B`).
 
 ## См. также
 
