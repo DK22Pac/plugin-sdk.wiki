@@ -41,7 +41,7 @@ When you start Visual Studio for the first time, you need to select a color them
 
 ## Code::Blocks
 
-Download the latest version Code::Blocks and get get installation instructions at the [official Code::Blocks forum](http://forums.codeblocks.org/index.php/board,20.0.html).
+Download the latest version Code::Blocks and get installation instructions at the [official Code::Blocks forum](http://forums.codeblocks.org/index.php/board,20.0.html).
 
 ## See also
 
