@@ -37,7 +37,11 @@ In the "Language Packages" tab, select the languages ​​you want.
 
 ![Img3](http://i.imgur.com/c75PCTJ.png)
 
-When you start Visual Studio for the first time, you need to select a color theme, as well as the parameters of the development environment ("Visual C ++").
+When you start Visual Studio for the first time, you need to select a color theme, as well as the parameters of the development environment ("Visual C++").
+
+## Code::Blocks
+
+Download the latest version Code::Blocks and get get installation instructions at the [official Code::Blocks forum](http://forums.codeblocks.org/index.php/board,20.0.html).
 
 ## See also
 
