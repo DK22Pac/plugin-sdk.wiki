@@ -42,3 +42,5 @@ When you start Visual Studio for the first time, you need to select a color them
 ## See also
 
 [Set up plugin-sdk](https://github.com/DK22Pac/plugin-sdk/wiki/Set-up-plugin-sdk)
+
+[Creating a new plugin in plugin-sdk](https://github.com/DK22Pac/plugin-sdk/wiki/Creating-a-new-plugin-in-plugin-sdk)
