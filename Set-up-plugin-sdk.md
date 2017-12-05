@@ -41,3 +41,5 @@ And use menu for building: `Build` > `Build solution` (`Ctrl+Shift+B` by default
 ## See also
 
 [Installing development environment (IDE)](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-development-environment-(IDE))
+
+[Creating a new plugin in plugin-sdk](https://github.com/DK22Pac/plugin-sdk/wiki/Creating-a-new-plugin-in-plugin-sdk)
