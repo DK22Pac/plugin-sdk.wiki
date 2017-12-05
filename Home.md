@@ -4,7 +4,7 @@
 
 [**Set up plugin-sdk**](https://github.com/DK22Pac/plugin-sdk/wiki/Set-up-plugin-sdk)
 
-[**Plugin SDK projects build configurations**](https://github.com/DK22Pac/plugin-sdk/wiki/Plugin-SDK-projects-build-configurations)
+[**Creating a new plugin in plugin-sdk**](https://github.com/DK22Pac/plugin-sdk/wiki/Creating-a-new-plugin-in-plugin-sdk)
 
 # Добро пожаловать на вики plugin-sdk!
 
