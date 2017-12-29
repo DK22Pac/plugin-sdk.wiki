@@ -13,7 +13,10 @@ Writing plugins with plugin-sdk implies the use of Microsoft Visual Studio or Co
 
 ## Visual Studio
 
-When installing Visual Studio, make sure that you have selected components **Common tools for VC++**, **Windows SDK** and **Windows XP Support for C ++** (the latter only for version 2012 and later).
+When installing Visual Studio, make sure that you have selected these components:
+* **Common tools for VC++**
+* **Windows SDK** (not needed for Visual Studio 2010-2013)
+* **Windows XP Support for C++** (not needed for Visual Studio 2010-2013)
 
 > ! The names of these components may differ slightly in different versions of Visual Studio.
 
@@ -41,7 +44,7 @@ When you start Visual Studio for the first time, you need to select a color them
 
 ## Code::Blocks
 
-Download the latest version Code::Blocks and get installation instructions at the [official Code::Blocks forum](http://forums.codeblocks.org/index.php/board,20.0.html).
+Download the latest Code::Blocks version and get installation instructions at the [official Code::Blocks forum](http://forums.codeblocks.org/index.php/board,20.0.html).
 
 ## See also
 
