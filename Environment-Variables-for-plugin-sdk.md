@@ -25,3 +25,5 @@ To add an Environment Variable to your system manually, follow these steps:
 4. Put in the variable value (actually the approprivate path) and click `OK`
 
 Be careful that you **do not** put trailing slashes (e.g. C:\WINDOWS\\) into the variables.
+
+Also, if you use **Code::Blocks**, do not use paths with spaces in plugin-sdk environment variables.
