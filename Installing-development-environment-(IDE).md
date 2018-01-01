@@ -44,7 +44,7 @@ When you start Visual Studio for the first time, you need to select a color them
 
 ## Code::Blocks
 
-Download the latest Code::Blocks version at the [official Code::Blocks website](http://www.codeblocks.org/downloads/26) (Download the regular version there, usually called as `codeblocks-***-setup.exe`, where `***` is a Code::Blocks version.
+Download the latest Code::Blocks version at the [official Code::Blocks website](http://www.codeblocks.org/downloads/26) (Download the regular version there, usually called as `codeblocks-***-setup.exe`, where `***` is a Code::Blocks version).
 
 Once you launhed Code::Blocks installer, click `Next` on `Welcome` screen, and accept `License Agreement`. Select `Full` installation type on `Choose components` screen:
 
