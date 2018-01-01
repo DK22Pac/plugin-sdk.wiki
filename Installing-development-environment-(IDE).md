@@ -44,8 +44,28 @@ When you start Visual Studio for the first time, you need to select a color them
 
 ## Code::Blocks
 
-Download the latest Code::Blocks version and get installation instructions at the [official Code::Blocks website]:
- http://www.codeblocks.org/downloads/26 (Download the regular version there, usually called as `codeblocks-***-setup.exe`, where *** is a Code::Blocks version.
+Download the latest Code::Blocks version and get installation instructions at the [official Code::Blocks website](http://www.codeblocks.org/downloads/26) (Download the regular version there, usually called as `codeblocks-***-setup.exe`, where `***` is a Code::Blocks version.
+
+Once you launhed Code::Blocks installer, click `Next` on `Welcome` screen, and accept `License Agreement`. Select `Full` installation type on `Choose components` screen:
+
+![Img4](https://i.imgur.com/xIwcT7t.png)
+
+Then, select destination folder and click `Install`. Run Code::Blocks after installation. Skip `Compilers auto-detection` window if it was shown. Go to `Settings` > `Compiler...` and open `Toolchain executables` tab.
+
+Select `Compiler's installation directory` (a directory where MinGW compiler was installed) and then setup all other parameters as shown on a screen below:
+
+![Img5](https://i.imgur.com/xsnLVRo.png)
+
+Save your changes by pressing `OK` button.
+
+### Additional setup
+
+A `SpellChecker` plugin for Code::Blocks is enabled by default, and it may be annoying for you sometimes.
+Go to `Settings` > `Editor` and select `SpellCheker` tab on the left panel and disable `Enable online spell checker` option.
+
+### Paths restriction
+
+Try to avoid paths with space characters in Code::Blocks. This applies to project folder path, along with paths to plugin-sdk folder, paths to CLEO SDK and DirectX SDK folders and paths to GTA folders.
 
 ## See also
 
