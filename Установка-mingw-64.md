@@ -3,13 +3,13 @@ https://sourceforge.net/projects/mingw-w64/
 
 2. Запустить скачанный инсталлятор. Выбрать следующие параметры:
 
-![](http://i.imgur.com/QCydHUq.png)
+![](https://i.imgur.com/5AHLFlz.png)
 
 > ! Версию (Version) можно сменить на актуальную (она будет выбрана по умолчанию).
 
 Также указать папку установки:
 
-![](http://i.imgur.com/9FprIKK.png)
+![](https://i.imgur.com/QAKRG7W.png)
 
 3. Добавить папку с инструментами mingw-64 (папка установки `mingw-64/mingw32/bin`📁) в переменную Path:
 
