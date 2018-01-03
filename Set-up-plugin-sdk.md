@@ -26,9 +26,9 @@ After configuring `PLUGIN_SDK_DIR` variable, it will be possible to install addi
 
 After the installation, click on the `Generate` button in the `Generate Plugin-SDK solution/workspace` section. After that, plugin-sdk solution will be created.
 
-## 3. Build plugin-sdk solution
+## 3. Build plugin-sdk solution/workspace
 
-Go to the `plugin-sdk` folder, and open created solution (plugin.sln for Visual Studio, plugin.workspace for Code::Blocks). Build solution in Release and Debug modes.
+Go to the `plugin-sdk` folder, and open created solution (**plugin.sln** for Visual Studio, **plugin.workspace** for Code::Blocks). Build solution in Release and Debug modes.
 
 ### Visual Studio
 
