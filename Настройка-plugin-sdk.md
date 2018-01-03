@@ -28,7 +28,7 @@
 
 ## 3. Постройте решение plugin-sdk
 
-Зайдите в папку `plugin-sdk` и откройте созданное решение (plugin.sln для Visual Studio, plugin.workspace для Code::Blocks). Постройте решение в режимах Release и Debug.
+Зайдите в папку `plugin-sdk` и откройте созданное решение (**plugin.sln** для Visual Studio, **plugin.workspace** для Code::Blocks). Постройте решение в режимах Release и Debug.
 
 ### Visual Studio
 
