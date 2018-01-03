@@ -9,7 +9,7 @@ Writing plugins with plugin-sdk implies the use of Microsoft Visual Studio or Co
 | Visual Studio 2010 | Project templates      | No                   | mingw-64 |
 | Code::Blocks       | Project Wizard         | Yes                  | mingw-64 |
 
-> ! For Code::Blocks, and also for Visual Studio versions before 2015 you will also need to install the compiler (mingw) (for details, see [Installing mingw-64](https://github.com/DK22Pac/plugin-sdk/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-mingw-64)).
+> ! For Code::Blocks, and also for Visual Studio versions before 2015 you will also need to install the compiler (mingw) (for details, see [Installing mingw-64](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-mingw-64)).
 
 ## Visual Studio
 
