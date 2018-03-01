@@ -2,7 +2,7 @@
 
 To download the repository, you must install [Git](https://git-scm.com) for Windows.
 
-> ! Git can be installed during Visual Studio installation (2015, 2017) by selecting the corresponding item in the installer.
+> ! Git can be installed during Visual Studio installation by selecting the corresponding item in the installer.
 
 > ! Git for Windows XP can be found here: https://github.com/git-for-windows/git/releases/tag/v2.10.0.windows.1
 
