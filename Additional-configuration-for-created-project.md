@@ -1,4 +1,4 @@
-If you create a project for several games in `Visual Studio 2015 -...`, then in the created project you will have such configuration names:
+If you create a project for several games in `Visual Studio`, then in the created project you will have such configuration names:
 
 ```
 GTA3 Release | x86
