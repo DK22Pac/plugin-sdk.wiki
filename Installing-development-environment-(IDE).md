@@ -6,8 +6,6 @@ Writing plugins with plugin-sdk implies the use of Microsoft Visual Studio or Co
 | Visual Studio 2015 | Project Wizard         | Yes                  | msbuild  |
 | Code::Blocks       | Project Wizard         | Yes                  | mingw-64 |
 
-> ! For Code::Blocks, you will also need to install the compiler (mingw) (for details, see [Installing mingw-64](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-mingw-64)).
-
 ## Visual Studio
 
 When installing Visual Studio, make sure that you have selected these components:
@@ -47,9 +45,13 @@ Once you launched Code::Blocks installer, click `Next` on `Welcome` screen, and 
 
 ![Img4](https://i.imgur.com/xIwcT7t.png)
 
-Then, select destination folder and click `Install`. Run Code::Blocks after installation. Skip `Compilers auto-detection` window if it was shown. Go to `Settings` > `Compiler...` and open `Toolchain executables` tab.
+Then, select destination folder and click `Install`. Run Code::Blocks after installation. Skip `Compilers auto-detection` window if it was shown.
 
-Select `Compiler's installation directory` (a directory where MinGW compiler was installed) and then setup all other parameters as shown on a screen below:
+Now, you need to install **mingw-64** compiler. For details, see [Installing mingw-64](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-mingw-64)).
+
+After **mingw-64** is installed, open Code::Blocks and go to `Settings` > `Compiler...` and open `Toolchain executables` tab.
+
+Select `Compiler's installation directory` (a directory where **mingw-64** was installed) and then setup all other parameters as shown on a screen below:
 
 ![Img5](https://i.imgur.com/xsnLVRo.png)
 
