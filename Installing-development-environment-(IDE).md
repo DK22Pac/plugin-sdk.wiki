@@ -47,11 +47,11 @@ Once you launched Code::Blocks installer, click `Next` on `Welcome` screen, and 
 
 Then, select destination folder and click `Install`. Run Code::Blocks after installation. Skip `Compilers auto-detection` window if it was shown.
 
-Now, you need to install **mingw-64** compiler. For details, see [Installing mingw-64](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-mingw-64)).
+Now, you need to install **Mingw-w64** compiler. For details, see [Installing mingw-64](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-mingw-64).
 
-After **mingw-64** is installed, open Code::Blocks and go to `Settings` > `Compiler...` and open `Toolchain executables` tab.
+After **Mingw-w64** is installed, open Code::Blocks and go to `Settings` > `Compiler...` and open `Toolchain executables` tab.
 
-Select `Compiler's installation directory` (a directory where **mingw-64** was installed) and then setup all other parameters as shown on a screen below:
+Select `Compiler's installation directory` (a directory where **Mingw-w64** was installed) and then setup all other parameters as shown on a screen below:
 
 ![Img5](https://i.imgur.com/xsnLVRo.png)
 
