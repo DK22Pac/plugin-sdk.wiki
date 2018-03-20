@@ -4,7 +4,7 @@
 Every header (`.h`/`.hpp`) and source (`.cpp`) file should start with a comment:
 ```cpp
 /*
-    Plugin-SDK ($GAME_NAME$) $FILE_TYPE$ file
+    Plugin-SDK ($GAME_NAME$) $SHARED$ $FILE_TYPE$ file
     Authors: GTA Community. See more here
     https://github.com/DK22Pac/plugin-sdk
     Do not delete this comment block. Respect others' work!
@@ -12,7 +12,8 @@ Every header (`.h`/`.hpp`) and source (`.cpp`) file should start with a comment:
 ```
 Where
 * `GAME_NAME` - game to which the file belongs - '**Grand Theft Auto San Andreas**', '**Grand Theft Auto Vice City**' or '**Grand Theft Auto 3**'. '**Grand Theft Auto**' for shared files.
-* `FILE_TYPE` - '**source**' for `.cpp` files, '**header**' for `.h` and `.hpp` files, '**SHARED**' for shared files.
+* `SHARED` - optional, '**SHARED**' for shared files.
+* `FILE_TYPE` - '**source**' for `.cpp` files, '**header**' for `.h` and `.hpp` files.
 ## 2. Tabs vs Spaces
 Don't use tabs! Spaces only.
 ```diff
