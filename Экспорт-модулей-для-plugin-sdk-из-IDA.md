@@ -8,8 +8,8 @@
 
 Для экспорта модулей из IDA разработаны следующие инструменты:
 
-1. Plugin-SDK Export (`PluginSdkImport` `.dll`/`.plw`) - плагин IDA для импорта базы данных plugin-sdk в базу IDA.
-2. Plugin-SDK Import (`PluginSdkExport` `.dll`/`.plw`) - плагин IDA для импорта базы данных plugin-sdk из базы IDA.
+1. Plugin-SDK Import (`PluginSdkImport` `.dll`/`.plw`) - плагин IDA для импорта базы данных plugin-sdk в базу IDA.
+2. Plugin-SDK Export (`PluginSdkExport` `.dll`/`.plw`) - плагин IDA для импорта базы данных plugin-sdk из базы IDA.
 3. Plugin-SDK Comments (`PluginSdkComments` `.dll`/`.plw`) - плагин IDA для упрощения создания комментариев к функциям и переменным, которые используются в базе данных plugin-sdk.
 4. Plugin-SDK Source Generator (`plugin-sdk-source-gen.exe`) - утилита для генерации модулей plugin-sdk из базы данных plugin-sdk.
 
