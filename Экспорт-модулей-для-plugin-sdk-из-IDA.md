@@ -114,7 +114,7 @@ CVector *__cdecl FindPlayerCoors(CVector *ret_outCoords, int playerIndex);
 
 ```cpp
 // module:SomeModule rt_param:SomeTemplateClass<TemplateParamType>
-void __cdecl TestFunction(SomeTemplateClass *rt_param)`;
+void __cdecl TestFunction(SomeTemplateClass *param)`;
 ```
 
 Если у параметра функции есть значение по умолчанию, то это значение определяется в атрибутах функциях (название атрибута - это название параметра функции с префиксом `dt_`).
