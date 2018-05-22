@@ -8,9 +8,3 @@ https://sourceforge.net/projects/mingw-w64/
 Then, choose the installation folder:
 
 ![](https://i.imgur.com/QAKRG7W.png)
-
-3. Now, add a folder with mingw-64 tools (the installation folder, `mingw-64/mingw32/bin`📁) into `Path` environment variable:
-
-`This PC` > `Properties` > `Advanced system settings` > `Advanced` > `Environment Variables...` > `System variables`
-
-![](http://i.imgur.com/p3Obz7U.png)
