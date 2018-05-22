@@ -1,10 +1,10 @@
 Writing plugins with plugin-sdk implies the use of Microsoft Visual Studio or Code::Blocks. A detailed list of supported development environments can be found below.
 
-| IDE                | Creating a new project | Multi-target project | Compiler |
-| ------------------ | ---------------------- | -------------------- | -------- |
-| Visual Studio 2017 | Project Wizard         | Yes                  | msbuild  |
-| Visual Studio 2015 | Project Wizard         | Yes                  | msbuild  |
-| Code::Blocks       | Project Wizard         | Yes                  | mingw-64 |
+| IDE                | Creating a new project | Multi-target project | Compiler  |
+| ------------------ | ---------------------- | -------------------- | --------- |
+| Visual Studio 2017 | Project Wizard         | Yes                  | msbuild   |
+| Visual Studio 2015 | Project Wizard         | Yes                  | msbuild   |
+| Code::Blocks       | Project Wizard         | Yes                  | mingw-w64 |
 
 ## Visual Studio
 
@@ -47,20 +47,15 @@ Once you launched Code::Blocks installer, click `Next` on `Welcome` screen, and 
 
 Then, select destination folder and click `Install`. Run Code::Blocks after installation. Skip `Compilers auto-detection` window if it was shown.
 
-Now, you need to install **Mingw-w64** compiler. For details, see [Installing mingw-64](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-mingw-64).
+Now, you need to install **mingw-w64** tools. For details, see [Installing mingw-64](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-mingw-w64).
 
-After **Mingw-w64** is installed, open Code::Blocks and go to `Settings` > `Compiler...` and open `Toolchain executables` tab.
+After **mingw-w64** is installed, open Code::Blocks and go to `Settings` > `Compiler...` and open `Toolchain executables` tab.
 
-Select `Compiler's installation directory` (a directory where **Mingw-w64** was installed) and then setup all other parameters as shown on a screen below:
+Select `Compiler's installation directory` (a directory where **mingw-w64** was installed) and then setup all other parameters as shown on a screen below:
 
 ![Img5](https://i.imgur.com/xsnLVRo.png)
 
 Save your changes by pressing `OK` button.
-
-### Additional setup
-
-A `SpellChecker` plugin for Code::Blocks is enabled by default, and it may be annoying for you sometimes.
-Go to `Settings` > `Editor` and select `SpellCheker` tab on the left panel and disable `Enable online spell checker` option.
 
 ### Paths restriction
 
