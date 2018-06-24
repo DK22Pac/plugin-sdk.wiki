@@ -6,9 +6,11 @@ To download the repository, you must install [Git](https://git-scm.com) for Wind
 
 > ! Git for Windows XP can be found here: https://github.com/git-for-windows/git/releases/tag/v2.10.0.windows.1
 
+Run the command line from the placewhere plugin-sdk repository should be located
+
 > ! If you use plugin-sdk with Code::Blocks, locate plugin-sdk repository in the root of any local disc.
 
-Run the command line from the placewhere plugin-sdk repository should be located (or go to this place from the command line) and run command
+ (or go to this place from the command line) and run command
 
 `git clone https://github.com/DK22Pac/plugin-sdk.git`
 
