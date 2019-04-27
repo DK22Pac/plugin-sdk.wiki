@@ -2,6 +2,7 @@ Writing plugins with plugin-sdk implies the use of Microsoft Visual Studio or Co
 
 | IDE                | Creating a new project | Multi-target project | Compiler  |
 | ------------------ | ---------------------- | -------------------- | --------- |
+| Visual Studio 2019 | Project Wizard         | Yes                  | msbuild   |
 | Visual Studio 2017 | Project Wizard         | Yes                  | msbuild   |
 | Visual Studio 2015 | Project Wizard         | Yes                  | msbuild   |
 | Code::Blocks       | Project Wizard         | Yes                  | mingw-w64 |
@@ -11,6 +12,8 @@ Writing plugins with plugin-sdk implies the use of Microsoft Visual Studio or Co
 When installing Visual Studio, make sure that you have selected these components:
 * **Common tools for VC++**
 * **Windows SDK**
+
+In case if you want to develop plugins with Windows XP support, you also need these components:
 * **Windows XP Support for C++**
 
 > ! The names of these components may differ slightly in different versions of Visual Studio.
