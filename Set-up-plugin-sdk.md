@@ -8,7 +8,7 @@ To download the repository, you must install [Git](https://git-scm.com) for Wind
 
 Run the command line from the placewhere plugin-sdk repository should be located
 
-> ! If you use plugin-sdk with Code::Blocks, locate plugin-sdk repository in the root of any local disc.
+> ! If you use plugin-sdk with Code::Blocks, locate plugin-sdk repository in the root of any local disc (this is needed to avoid possible problems with command-line length limit)
 
  (or go to this place from the command line) and run command
 
