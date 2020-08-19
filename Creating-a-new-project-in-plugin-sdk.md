@@ -1,4 +1,4 @@
-To create a new plugin, create a new Plugin-SDK project in your IDE.
+To create a new project, create a new Plugin-SDK project in your IDE.
 
 ## Creating a Plugin-SDK Project
 
