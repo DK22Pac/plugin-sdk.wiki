@@ -2,6 +2,7 @@ Writing plugins with plugin-sdk implies the use of Microsoft Visual Studio or Co
 
 | IDE                | Creating a new project | Multi-target project | Compiler  |
 | ------------------ | ---------------------- | -------------------- | --------- |
+| Visual Studio 2022 | Project Wizard         | Yes                  | msbuild   |
 | Visual Studio 2019 | Project Wizard         | Yes                  | msbuild   |
 | Visual Studio 2017 | Project Wizard         | Yes                  | msbuild   |
 | Visual Studio 2015 | Project Wizard         | Yes                  | msbuild   |
@@ -18,11 +19,11 @@ In case if you want to develop plugins with Windows XP support, you also need th
 
 > ! The names of these components may differ slightly in different versions of Visual Studio.
 
-### Visual Studio 2017
+### Visual Studio 2022
 
-Visual Studio 2017 is distributed in three main versions - Community, Professional and Enterprise.
+Visual Studio 2022 is distributed in three main versions - Community, Professional and Enterprise.
 
-You can download Visual Studio 2017 at the page https://www.visualstudio.com/downloads/
+You can download Visual Studio 2022 at the page https://www.visualstudio.com/downloads/
 
 The Community version is available for free, Professional and Enterprise versions are available for trial period.
 
