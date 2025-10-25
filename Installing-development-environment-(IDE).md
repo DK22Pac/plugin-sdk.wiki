@@ -1,5 +1,5 @@
-### Microsoft Visual Studio
-Writing plugins with Plugin-SDK implies the use of Microsoft Visual Studio 2022 or later.
+### Visual Studio
+Writing plugins with Plugin-SDK implies the use of **Microsoft Visual Studio 2022** or later.
 
 When installing Visual Studio, make sure that you have selected these components:
 * **Common tools for VC++**
