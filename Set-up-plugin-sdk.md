@@ -27,7 +27,7 @@ Launch `installer-launcher.exe` application located in the `plugin-sdk` folder:
 On first startup, the application will try to automatically detect directory paths to Plugin-SDK and installed GTA games.
 You can then manually point out the missed locations using the `...` button next to the path's text boxes. Not all paths are neccesary and can be specified later if needed.
 
-> ! Auto-detection can be triggered again by clearing the contents of the Plugin-SDK path edition text box, applying the changes with enter, then restarting the installer application.  
+> ! Auto-detection can be triggered again by clearing the contents of the Plugin-SDK path edition text box, applying the changes with **Enter** key, then restarting the installer application.  
   
 The Plugin-SDK and at least one game directory needs to be specified in order to proceed to the next step.
 More information about variables can be found [here](https://github.com/DK22Pac/plugin-sdk/wiki/Environment-Variables-for-plugin-sdk).
