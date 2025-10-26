@@ -4,7 +4,7 @@ The new user plugin creation process requires correctly installed and configured
 Launch `installer-launcher.exe` application located in the Plugin-SDK directory:
 <p align="center"><img width="162" height="144" alt="image" src="https://github.com/user-attachments/assets/0c0fdd5e-807a-446a-99ef-d75b4859b4a2" /></p>  
 
-If SDK was correctly configured you will be able access the new plugin creation form:
+If SDK was correctly configured you will be able to access the new plugin creation form:
 <p align="center"><img width="800" height="367" alt="image" src="https://github.com/user-attachments/assets/f42f68a5-8d3d-4457-8509-e9fcb5f1e833" /></p>  
 
 From here the process is straightforward: enter your plugin name, select the games it will support and press the `Visual Studio` button below. The console window will show up for a moment. If the generation success, the directory containing the generated plugin project will automatically open up. You can relocate your project files from this default location into more suitable place.  
