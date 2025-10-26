@@ -1,4 +1,4 @@
-### Visual Studio
+## Visual Studio
 Writing plugins with Plugin-SDK implies the use of **Microsoft Visual Studio 2022** or later.
 
 When installing Visual Studio, make sure that you have selected these components:
@@ -27,7 +27,7 @@ In the "Language Packages" tab, select the languages ​​you want.
 
 When you start Visual Studio for the first time, you need to select a color theme, as well as the parameters of the development environment ("Visual C++").
 
-### Paths restriction
+## Paths restriction
 
 Try to avoid paths with space characters. This applies to project folder path, along with paths to Plugin-SDK folder, paths to CLEO SDK and to GTA folders.
 
