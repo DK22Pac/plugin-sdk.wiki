@@ -48,7 +48,7 @@ When building a final version of your plugin for public release, make sure to us
 
 ## Running the plugin
 After building and automatically copying the plugin file into the game directory, you are ready to run it for the first time.  
-Go to the **Debug** menu at the top of the window and select **Start Debugging** (or use **F5** keyboard shortcut). The game will start up, then if you start new or load saved game, text on the screen should appear:
+Go to the **Debug** menu at the top of the window and select **Start Debugging** (or use **F5** keyboard shortcut). The game will start up, then if you start new or load saved game, the text on the screen should appear:
 <p align="center"><img width="797" height="305" alt="image" src="https://github.com/user-attachments/assets/914b9ca1-1ae3-46d2-bf34-c3df9b586c3c" /></p>  
 
 Congratulations! You just created your first working plugin!  
