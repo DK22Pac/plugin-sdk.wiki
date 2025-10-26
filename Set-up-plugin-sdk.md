@@ -44,7 +44,7 @@ In this step there is not much to do, but click the button. The console window w
 
 In order to later use in your projects, first Plugin-SDK libraries have to be built. Check target games you wish to develop plugins for on the list.
 The public release of your plugins will be built using **release configuration**, but for development process it will be handy using **debug configuration**. It opens the way to debug code execution using Visual Studio's built-in debugger.  
-After selecting configurations, click the `Visual Studio` button to start the building process. For each configuration, a console window will appear. Compilation of a single target can take up to a few minutes.  
+After selecting configurations, click the `Visual Studio` button below to start the building process. For each configuration, a console window will appear. Compilation of a single target can take up to a few minutes.  
 
 Having at least one plugin binary built finishes the Plugin-SDK setup process. More targets can be built later.
 
