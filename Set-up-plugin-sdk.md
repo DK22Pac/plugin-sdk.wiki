@@ -47,4 +47,4 @@ After selecting configurations, click the `Visual Studio` button to start the bu
 Having at least one plugin binary built finishes the Plugin-SDK setup process. More targets can be built later.
 
 # What's next?
-[Creating a new plugin in plugin-sdk](https://github.com/DK22Pac/plugin-sdk/wiki/Creating-a-new-plugin-in-plugin-sdk)
+[Creating a new plugin with Plugin-SDK](https://github.com/DK22Pac/plugin-sdk/wiki/Creating-a-new-plugin-in-plugin-sdk)
