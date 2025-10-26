@@ -1,78 +1,56 @@
-To create a new plugin, create a new Plugin-SDK project in your IDE.
+The new user plugin creation process requires correctly installed and configured Plugin-SDK. Before starting, make sure instructions from [Plugin-SDK installation guide](https://github.com/DK22Pac/plugin-sdk/wiki/Set-up-plugin-sdk) were performed.
 
-- [Creating a Plugin-SDK Project](#creating-a-plugin-sdk-project)
-- [Building a Plugin-SDK Project](#building)
+# Creating an new plugin project
+Launch `installer-launcher.exe` application located in Plugin-SDK folder:
+<p align="center"><img width="162" height="144" alt="image" src="https://github.com/user-attachments/assets/0c0fdd5e-807a-446a-99ef-d75b4859b4a2" /></p>  
 
-## Creating a Plugin-SDK Project
+If SDK was correctly configured you will be able access the new plugin creation form:
+<p align="center"><img width="800" height="367" alt="image" src="https://github.com/user-attachments/assets/f42f68a5-8d3d-4457-8509-e9fcb5f1e833" /></p>  
 
-This page assumes that you have fully set up your development environment, environment variables, and built the needed plugins, if not, please check out:
-- [Setting up your development environment](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-development-environment-(IDE))
-- [Environment variables and building the plugins](https://github.com/DK22Pac/plugin-sdk/wiki/Set-up-plugin-sdk)
+From here the process is straightforward: enter your plugin name, select the games it will support and press the `Visual Studio` button. The console window will show up for a moment. If the generation success, the directory containing the generated plugin project will automatically open up. You can relocate your project files from this default location into more suitable place.  
 
-### Visual Studio
+>! Do not get greedy when selecting supported games. Choosing them here just means a new platform configuration will be added to the project. Plugin code will not magically fit itself for the multiple games. While classic or Definitive Edition trilogies (GTA3, GTA Vice City and GTA San Andreas) are similar to each other and will share most of the plugin code, adding additional support for them, for example, GTA IV will require more work.
 
-Currently there are two ways to create your plugin, the old way might still work for older versions of Visual Studio, but does not work for the 2022 version and probably future versions.   
-The new way should support all versions of Visual Studio.
+>! Take note that you can select support for the games for which Plugin-SDK binaries have not been built yet. The newly generated plugin project will still be valid, but before trying to compile it, you will need to go back to the installer's 3rd step form and build the missing binaries.
 
-- [New way](#new-way)
-- [Old way](#old-way)
-  
-#### New way
+# Developing the plugin
+## Opening the project
+After generating and placing project files in your desired directory, you can proceed and open the solution by clicking on the file with the **.sln** file type extension. Visual Studio will start up, and your project should be opened. Go to the panel on the left and expand the project files tree. Double-click on the **Main.cpp** file.  
+<p align="center"><img width="779" height="218" alt="image" src="https://github.com/user-attachments/assets/29cf6563-adb7-4890-be6b-47a29a6260b8" /></p>  
 
-In your plugin-sdk root folder, launch the script `./tools/myplugin-gen/Generate MyPlugin.bat`
-A command prompt will be spawned, asking you for the game you want to create a plugin for, as of the time of writing, here are the supported inputs:
-- `GTA2`
-- `GTA3`
-- `GTAVC`
-- `GTASA`
-- `GTA4`
-
-You can also type `HELP` for the list of allowed inputs.   
-Once a game has been chosen, you will be asked for a project name, the name cannot be empty.   
-Finally, you will need to enter your Visual Studio version for the project.
-
-[![Img1New](https://i.imgur.com/5XlyoZ1.png)](https://i.imgur.com/5XlyoZ1.png)
-
-Your project will be generated in the directory `./tools/myplugin-gen/generated/` as a directory with the project name you entered as identifier, this directory will contain the `sln` file inside the `project_files` directory.
-
-You can now open this file with Visual Studio to start working on your plugin.
-
-#### Old way
-
-Select `File`>`New`>`Project...` in the menu.
-
-In the project creation window, select category `Visual C++`>`Plugin-SDK`, and select `Plugin-SDK Project` template.
-
-[![Img1](https://i.imgur.com/e8xfgiEl.png)](https://i.imgur.com/e8xfgiE.png)
-
-Then, in the Plugin-SDK Project Wizard window, configure the project and complete the creation.
-
->! You can use [Special variables for Project Wizard](https://github.com/DK22Pac/plugin-sdk/wiki/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B0-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0)
-
-[![Img2](https://i.imgur.com/rJSeveMl.png)](https://i.imgur.com/rJSeveM.png)
-
-### Code::Blocks
-
-Select `File`>`New`>`Project...` in the menu. In the project creation window, select `Plugin-SDK` category and `Plugin-SDK Project` template.
-
-[![Img4](https://i.imgur.com/pOBwuWEl.png)](https://i.imgur.com/pOBwuWE.png)
-
->! Try not to use space characters in project paths in Code::Blocks
-
-Then, in the Plugin-SDK Project Wizard window, configure the project and complete the creation.
-
->! You can use [Special variables for Project Wizard](https://github.com/DK22Pac/plugin-sdk/wiki/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B0-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0)
-
-[![Img5](https://i.imgur.com/FOWbrV8l.png)](https://i.imgur.com/FOWbrV8.png)
+The file editor will open the plugin source that wizard created for you.
+There is already some initial example code to start with: counting render frames and displaying that information as an on-screen text message.
 
 ## Building
+The project is ready for building right after the creation. Go to the **Build** at the top of the window and select **Build solution** (or use the Ctr+B keyboard shortcut).
 
-The project is ready for building right after the creation.
+Compilation will start and if everything goes smoothly in the output window at the bottom you should see messages like:  
+```
+Build started...
+1>------ Build started: Project: MyPlugin, Configuration: Debug GTA3 Win32 ------
+1>MyPlugin.vcxproj -> D:\MyProjects\GTA\MyPlugin\bin\GTA3\Debug\MyPlugin.III.asi
+1>INFO: No running task with such criteria found.
+1>D:\MyProjects\GTA\MyPlugin\bin\GTA3\Debug\MyPlugin.III.asi
+1>Count of copied files: 1.
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Elapsed 00:04,742 ==========
+```
+Three things happened there:
+* plugin file was created (usually .ASI filetype extension)
+* the target GTA game process was stopped if running (necessary when installing/updating ASI plugins)
+* generated plugin file was copied into the target game (usually into the `scripts` subdirectory)  
 
-When building a final version of your plugin, use `Release` mode.
+>! If you see an error message like `fatal error LNK1104: cannot open file 'plugin_iii’d.lib'` it means that the plugin binary for that game configuration has not been built yet. Go back to the installer wizard and use the Step 3 form to do so.  
 
-## See also
+>! If you see an error message like `fatal error C1083: cannot open include file: 'expected': No such file or directory` it means your Visual Studio has not installed support for the latest C++ language. Fix it using Visual Studio Installer (already present on your machine, look for it in the start menu)
 
-[Installing development environment (IDE)](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-development-environment-(IDE))
+When building a final version of your plugin for public release, make sure to use the `Release` configuration.
 
-[Set up plugin-sdk](https://github.com/DK22Pac/plugin-sdk/wiki/Set-up-plugin-sdk)
+## Running the plugin
+After building and automatically copying the plugin file into the game directory, you are ready to run it for the first time.  
+Go to the **Debug** menu at the top of the window and select **Start Debugging** (or use **F5** keyboard shortcut). The game will start up, then if you start new or load saved game, text on the screen should appear:
+<p align="center"><img width="797" height="305" alt="image" src="https://github.com/user-attachments/assets/914b9ca1-1ae3-46d2-bf34-c3df9b586c3c" /></p>  
+
+Congratulations! You just created your first working plugin!  
+  
+>! If you do not see the new text it might mean your game it not setup to run ASI plugins at all. Make sure you have some **ASI Loader** installed. If your project type is CLEO plugin it will require the CLEO to be installed and running too.
