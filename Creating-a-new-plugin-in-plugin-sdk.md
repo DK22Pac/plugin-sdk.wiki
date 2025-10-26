@@ -18,11 +18,11 @@ From here the process is straightforward: enter your plugin name, select the gam
 After generating and placing project files in your desired directory, you can proceed and open the solution by clicking on the file with the **.sln** file type extension. Visual Studio will start up, and your project should be opened. Go to the panel on the left and expand the project files tree. Double-click on the **Main.cpp** file.  
 <p align="center"><img width="779" height="218" alt="image" src="https://github.com/user-attachments/assets/29cf6563-adb7-4890-be6b-47a29a6260b8" /></p>  
 
-The file editor will open the plugin source that wizard created for you.
+The file editor will open the plugin source file that the installation wizard created for you.
 There is already some initial example code to start with: counting render frames and displaying that information as an on-screen text message.
 
 ## Building
-The project is ready for building right after the creation. Go to the **Build** at the top of the window and select **Build solution** (or use the Ctr+B keyboard shortcut).
+The project is ready for building right after the creation. Go to the **Build** at the top of the window and select **Build solution** (or use the **Ctr+B** keyboard shortcut).
 
 Compilation will start and if everything goes smoothly in the output window at the bottom you should see messages like:  
 ```
