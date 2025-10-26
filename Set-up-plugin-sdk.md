@@ -2,6 +2,8 @@ Following process will require **Visual Studio 2022** or later with **latest C++
 
 # Copy Plugin-SDK repository to your disk
 
+> ! Plugin-SDK will need about 1 GB of disk space per each supported game. Make sure to locate it on disk drive with sufficient free space available.
+
 ## Clone the repository...
 Clone the `https://github.com/DK22Pac/plugin-sdk.git` repository to your machine.  
 If you do not know what it means, I warmly recommend you to learn about [Version Control](https://en.wikipedia.org/wiki/Version_control). It is standard practice in the software development world to use code management tools to keep track of changes in projects.  
@@ -43,7 +45,6 @@ The public release of your plugins will be built using **release configuration**
 After selecting configurations, click the `Visual Studio` button to start the building process. For each configuration, a console window will appear. Compilation of a single target can take up to a few minutes.  
 
 Having at least one plugin binary built finishes the Plugin-SDK setup process. More targets can be built later.
-
 
 # What's next?
 [Creating a new plugin in plugin-sdk](https://github.com/DK22Pac/plugin-sdk/wiki/Creating-a-new-plugin-in-plugin-sdk)
