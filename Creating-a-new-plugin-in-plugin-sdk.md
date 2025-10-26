@@ -61,7 +61,7 @@ It is a built-in Visual Studio feature allowing to monitor execution and inspect
 To start debugging, your code needs to be compiled in debug mode. Make sure debug configuration is selected and then build the project:
 <p align="center"><img width="408" height="84" alt="image" src="https://github.com/user-attachments/assets/45de4bef-e02b-45c8-b5ae-9cfad4438c38" /></p>  
 
-Plugin compiled and ran in debug mode will automatically pause on critical errors (catching the exceptions) and Visual Studio will show the exact line in your code where it occurred. You also will be able to manually place **breakpoints** in your code to pause program execution there.
+Plugin compiled and ran in debug mode will automatically pause on critical errors (catching the exceptions) and Visual Studio will show the exact line in your code where it occurred. You also will be able to manually place **breakpoints** pause program execution at desired code locations.
 
 >! Debugger pausing your plugin will also cause the game process to be paused. This means it won't listen to and process any events, including requests for window minimization (so-called ALT-TABing). This means if the game is running in full screen mode, you will be trapped in the paused game with no way to switch to other windows.  
 It is recommended during debugging to run the game in windowed mode. You can use [Windowed Mode plugin](https://github.com/ThirteenAG/III.VC.SA.WindowedMode/releases) to do so.  
