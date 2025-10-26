@@ -25,7 +25,7 @@ Launch `installer-launcher.exe` application located in the `plugin-sdk` folder:
 <p align="center"><img width="800" height="347" alt="Installer wizard application's paths setup form" src="https://github.com/user-attachments/assets/5f63679a-e522-44e6-86e6-12a2f566d997" /></p>  
 
 On first startup, the application will try to automatically detect directory paths to Plugin-SDK and installed GTA games.
-You can then manually point out the missed locations using the `...` button next to the path's text boxes.
+You can then manually point out the missed locations using the `...` button next to the path's text boxes. Not all paths are neccesary and can be specified later if needed.
 
 > ! Auto-detection can be triggered again by clearing the contents of the Plugin-SDK path edition text box, applying the changes with enter, then restarting the installer application.  
   
