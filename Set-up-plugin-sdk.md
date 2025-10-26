@@ -1,4 +1,4 @@
-Following process will require **Visual Studio 2022** or later with **latest C++** language support installed on your machine. If you do not have it yet see [Installing development environment (IDE)](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-development-environment-(IDE))
+Following process will require **Visual Studio 2022** or later with **latest C++** language support installed on your machine. If you do not have it yet see [Installing development environment (IDE)](https://github.com/DK22Pac/plugin-sdk/wiki/Installing-development-environment-(IDE)).
 
 # Copy Plugin-SDK repository to your disk
 
@@ -11,14 +11,14 @@ Plugin-SDK uses the most popular version control software: **Git**. Many people 
 > ! Git can be installed during Visual Studio installation by selecting the corresponding item in the installer.
 
 ## ... or download the files
-If you are not feeling confident enough yet to use the Git you can then just download and extract the contents of the [archive](https://github.com/DK22Pac/plugin-sdk/archive/refs/heads/master.zip)
+If you are not feeling confident enough yet to use the Git you can then just download and extract the contents of the [archive](https://github.com/DK22Pac/plugin-sdk/archive/refs/heads/master.zip).
 
 # Configure and build the Plugin-SDK
 ## 1. Setup environment variables
 Plugin-SDK itself and later your own plugin projects will locate the PSDK and other components by environment variables configured in the operating system. This eliminates the need for specifying exact paths in your project, meaning they can be placed or moved anywhere on your computer. It also guarantees that the project can be used on other people's machines (if you decide to make your plugin open sourced).
 
 Launch `installer-launcher.exe` in `plugin-sdk` folder.
-> ! If you have problems running the application, make sure you have [.NET Framework 4.8 runtime](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-web-installer) installed  
+> ! If you have problems running the application, make sure you have [.NET Framework 4.8 runtime](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-web-installer) installed.  
 
 <p align="center"><img width="800" height="347" alt="Installer wizard application's paths setup form" src="https://github.com/user-attachments/assets/5f63679a-e522-44e6-86e6-12a2f566d997" /></p>  
 
@@ -47,4 +47,4 @@ After selecting configurations, click the `Visual Studio` button to start the bu
 Having at least one plugin binary built finishes the Plugin-SDK setup process. More targets can be built later.
 
 # What's next?
-[Creating a new plugin with Plugin-SDK](https://github.com/DK22Pac/plugin-sdk/wiki/Creating-a-new-plugin-in-plugin-sdk)
+[Creating a new plugin with the Plugin-SDK](https://github.com/DK22Pac/plugin-sdk/wiki/Creating-a-new-plugin-in-plugin-sdk)
