@@ -42,7 +42,7 @@ Three things happened there:
 
 >! If you see an error message like `fatal error LNK1104: cannot open file 'plugin_iii’d.lib'` it means that the plugin binary for that game configuration has not been built yet. Go back to the installer wizard and use the Step 3 form to do so.  
 
->! If you see an error message like `fatal error C1083: cannot open include file: 'expected': No such file or directory` it means your Visual Studio has not installed support for the latest C++ language. Fix it using Visual Studio Installer (already present on your machine, look for it in the start menu)
+>! If you see an error message like `fatal error C1083: cannot open include file: 'expected': No such file or directory` it means your Visual Studio does not support latest C++ language. Fix it using **Visual Studio Installer** (already present on your machine, look for it in the start menu) by upgrading to the **Visual Studio 2022** or installing the missing C++ components.
 
 When building a final version of your plugin for public release, make sure to use the `Release` configuration.
 
