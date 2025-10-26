@@ -31,6 +31,5 @@ When you start Visual Studio for the first time, you need to select a color them
 
 Try to avoid paths with space characters. This applies to project folder path, along with paths to Plugin-SDK folder, paths to CLEO SDK and to GTA folders.
 
-## See also
-
+## What's next?
 [Set up plugin-sdk](https://github.com/DK22Pac/plugin-sdk/wiki/Set-up-plugin-sdk)
