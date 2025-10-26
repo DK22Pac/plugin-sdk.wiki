@@ -1,15 +1,15 @@
 The new user plugin creation process requires correctly installed and configured Plugin-SDK. Before starting, make sure instructions from [Plugin-SDK installation guide](https://github.com/DK22Pac/plugin-sdk/wiki/Set-up-plugin-sdk) were performed.
 
 # Creating an new plugin project
-Launch `installer-launcher.exe` application located in Plugin-SDK folder:
+Launch `installer-launcher.exe` application located in the Plugin-SDK directory:
 <p align="center"><img width="162" height="144" alt="image" src="https://github.com/user-attachments/assets/0c0fdd5e-807a-446a-99ef-d75b4859b4a2" /></p>  
 
 If SDK was correctly configured you will be able access the new plugin creation form:
 <p align="center"><img width="800" height="367" alt="image" src="https://github.com/user-attachments/assets/f42f68a5-8d3d-4457-8509-e9fcb5f1e833" /></p>  
 
-From here the process is straightforward: enter your plugin name, select the games it will support and press the `Visual Studio` button. The console window will show up for a moment. If the generation success, the directory containing the generated plugin project will automatically open up. You can relocate your project files from this default location into more suitable place.  
+From here the process is straightforward: enter your plugin name, select the games it will support and press the `Visual Studio` button below. The console window will show up for a moment. If the generation success, the directory containing the generated plugin project will automatically open up. You can relocate your project files from this default location into more suitable place.  
 
->! Do not get greedy when selecting supported games. Choosing them here just means a new platform configuration will be added to the project. Plugin code will not magically fit itself for the multiple games. While classic or Definitive Edition trilogies (GTA3, GTA Vice City and GTA San Andreas) are similar to each other and will share most of the plugin code, adding additional support for them, for example, GTA IV will require more work.
+>! Do not get greedy when selecting supported games. Choosing them here just means a new platform configuration will be added to the project. Plugin code will not magically fit itself for the multiple games. While classic or Definitive Edition trilogies (GTA3, GTA Vice City and GTA San Andreas) are similar to each other and will share most of the plugin code, adding additional support for, for example, GTA IV will require more work.
 
 >! Take note that you can select support for the games for which Plugin-SDK binaries have not been built yet. The newly generated plugin project will still be valid, but before trying to compile it, you will need to go back to the installer's 3rd step form and build the missing binaries.
 
