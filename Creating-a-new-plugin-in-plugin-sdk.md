@@ -9,7 +9,7 @@ If SDK was correctly configured you will be able to access the new plugin creat
 
 From here the process is straightforward: enter your plugin name, select the games it will support and press the `Visual Studio` button below. The console window will show up for a moment. If the generation success, the directory containing the generated plugin project will automatically open up. You can relocate your project files from this default location into more suitable place.  
 
->! Do not get greedy when selecting supported games. Choosing them here just means a new platform configuration will be added to the project. Plugin code will not magically fit itself for the multiple games. While classic or Definitive Edition trilogies (GTA3, GTA Vice City and GTA San Andreas) are similar to each other and will share most of the plugin code, adding additional support for, for example, GTA IV will require more work.
+>! Do not get greedy when selecting supported games. Choosing them here just means a new platform configuration will be added to the project. Plugin code will not magically fit itself for the multiple games. While titles of classic or Definitive Edition trilogies (GTA3, GTA Vice City and GTA San Andreas) are similar to each other and will share most of the plugin code, adding additional support for, for example, GTA IV will require more work.
 
 >! Take note that you can select support for the games for which Plugin-SDK binaries have not been built yet. The newly generated plugin project will still be valid, but before trying to compile it, you will need to go back to the installer's 3rd step form and build the missing binaries.
 
