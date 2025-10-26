@@ -17,7 +17,7 @@ If you are not feeling confident enough yet to use the Git you can then just dow
 ## 1. Setup environment variables
 Plugin-SDK itself and later your own plugin projects will locate the PSDK and other needed components using **environment variables** configured in the operating system. This eliminates the need for specifying exact paths in your projects, meaning they can be placed or moved anywhere on your computer. It also guarantees that the project can be used on other people's machines (if you decide to make your plugin open sourced).
 
-Launch `installer-launcher.exe` in `plugin-sdk` folder:  
+Launch `installer-launcher.exe` application located in the `plugin-sdk` folder:  
 <p align="center"><img width="162" height="144" alt="image" src="https://github.com/user-attachments/assets/d610ec29-6e23-42cd-9545-30662dafbe57" /></p>  
 
 > ! If you have problems running the application, make sure you have [.NET Framework 4.8 runtime](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-web-installer) installed.  
