@@ -22,7 +22,7 @@ The file editor will open the plugin source file that the installation wizard cr
 There is already some initial example code to start with: counting render frames and displaying that information as an on-screen text message.
 
 ## Building
-The project is ready for building right after the creation. Go to the **Build** menu at the top of the window and select **Build solution** (or use the **Ctr+B** keyboard shortcut).
+The project is ready for building right after the creation. Go to the **Build** menu at the top of the window and select **Build solution** (or use the **F7** keyboard shortcut).
 
 Compilation will start and if everything goes smoothly in the output window at the bottom you should see messages like:  
 ```
